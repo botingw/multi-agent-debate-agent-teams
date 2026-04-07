@@ -1,0 +1,1 @@
+@grok-latest-multi-agent.md 我想調查claude code agent teams這種機制適不適合在langchain or langgraph框架上實現，請用grok-latest-multi-agent.md 學到的知識，加上 agent-teams-advisor skill主見一個團隊討論這個問題並給我詳細的報告
